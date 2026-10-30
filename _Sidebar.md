@@ -1,0 +1,7 @@
+* [Главная](Home)
+  * [Архитектура](Architecture)
+  * [Алгоритм](Algorithm)
+  * [Процесс разработки](Process)
+    * [Роли](Team)
+  * [Тестирование и деплой](Testing-and-Deploy)
+  * [Роадмап](Roadmap)
